@@ -5,7 +5,7 @@
   "main": "generate.js",
   "scripts": {
     "start": "node generate.js",
-    "test": "node --test tests/node/*.test.js",
+    "test": "node --test tests/node/formatter.test.js tests/node/generate.test.js",
     "sizes": "node generate.js --list-sizes",
     "config": "node generate.js --show-config"
   },
